@@ -175,3 +175,7 @@ If you want to do transparency yourself, you can override the `Normal` color to 
 ## Questions? Need help?
 
 If you need help with the plugin you can ask any questions on [discussions][discussions].
+
+## Support
+
+If this project saves you time, you can support its development on [Ko-fi](https://ko-fi.com/vanstabholme).
