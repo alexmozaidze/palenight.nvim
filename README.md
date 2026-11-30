@@ -178,4 +178,6 @@ If you need help with the plugin you can ask any questions on [discussions][disc
 
 ## Support
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/vanstabholme)
+
 If this project saves you time, you can support its development on [Ko-fi](https://ko-fi.com/vanstabholme).
